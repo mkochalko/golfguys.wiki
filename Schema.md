@@ -4,6 +4,7 @@
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `username`      | string      |   not null, unique |
+| `promo_code`      | boolean      |   optional |
 | `email`      | string      |   not null, unique |
 | `tier1`      | integer | not null, foreign_key |
 | `tier2`      | integer | not null, foreign_key |
